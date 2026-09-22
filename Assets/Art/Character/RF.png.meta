@@ -1,0 +1,543 @@
+fileFormatVersion: 2
+guid: 7e45ed193e7af5047916b95a3b27f85d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4894318741247775692
+    second: Correr_Adelante-removebg-preview_0
+  - first:
+      213: 5684274701008653745
+    second: Correr_Adelante-removebg-preview_1
+  - first:
+      213: 8849673732887422121
+    second: Correr_Adelante-removebg-preview_2
+  - first:
+      213: -5553010064538495306
+    second: Correr_Adelante-removebg-preview_3
+  - first:
+      213: -724931143531190330
+    second: Correr_Adelante-removebg-preview_4
+  - first:
+      213: -3893674990921000593
+    second: Correr_Adelante-removebg-preview_5
+  - first:
+      213: 509286491066169631
+    second: Correr_Adelante-removebg-preview_6
+  - first:
+      213: 3417162992316628534
+    second: Correr_Adelante-removebg-preview_7
+  - first:
+      213: 536719523954152668
+    second: Correr_Adelante-removebg-preview_8
+  - first:
+      213: 317790902485825838
+    second: Correr_Adelante-removebg-preview_9
+  - first:
+      213: -4483427301280051200
+    second: Correr_Adelante-removebg-preview_10
+  - first:
+      213: -3753296732243319741
+    second: Correr_Adelante-removebg-preview_11
+  - first:
+      213: 3335848438899397393
+    second: Correr_Adelante-removebg-preview_12
+  - first:
+      213: 2674498893351520739
+    second: Correr_Adelante-removebg-preview_13
+  - first:
+      213: -5864357233321479465
+    second: Correr_Adelante-removebg-preview_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 60
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Correr_Adelante-removebg-preview_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 136
+        width: 71
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43ca36a3903e31cb0800000000000000
+      internalID: -4894318741247775692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Correr_Adelante-removebg-preview_1
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 138
+        width: 82
+        height: 142
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd4c5759b992ee40800000000000000
+      internalID: 5684274701008653745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Correr_Adelante-removebg-preview_2
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 137
+        width: 75
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a42cda5f5b50da70800000000000000
+      internalID: 8849673732887422121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Correr_Adelante-removebg-preview_3
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 137
+        width: 67
+        height: 147
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b6930574cebfe2b0800000000000000
+      internalID: -5553010064538495306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Correr_Adelante-removebg-preview_4
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 139
+        width: 78
+        height: 149
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c7a43f37f680f5f0800000000000000
+      internalID: -724931143531190330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Correr_Adelante-removebg-preview_5
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 138
+        width: 74
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f69d45fa933e6f9c0800000000000000
+      internalID: -3893674990921000593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Correr_Adelante-removebg-preview_6
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 137
+        width: 69
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1977e48d59511700800000000000000
+      internalID: 509286491066169631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Correr_Adelante-removebg-preview_7
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 137
+        width: 76
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63eb4a8f2a33c6f20800000000000000
+      internalID: 3417162992316628534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Correr_Adelante-removebg-preview_8
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 0
+        width: 66
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd4dd49309fc27700800000000000000
+      internalID: 536719523954152668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Correr_Adelante-removebg-preview_9
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 0
+        width: 68
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e29b48f5425096400800000000000000
+      internalID: 317790902485825838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Correr_Adelante-removebg-preview_10
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 0
+        width: 73
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0001aeaaf9aa7c1c0800000000000000
+      internalID: -4483427301280051200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Correr_Adelante-removebg-preview_11
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 0
+        width: 67
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 344a002028c99ebc0800000000000000
+      internalID: -3753296732243319741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Correr_Adelante-removebg-preview_12
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 0
+        width: 70
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 113d3292b705b4e20800000000000000
+      internalID: 3335848438899397393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Correr_Adelante-removebg-preview_13
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 0
+        width: 78
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e9846ac29abd1520800000000000000
+      internalID: 2674498893351520739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Correr_Adelante-removebg-preview_14
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 0
+        width: 73
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d271efba2e9d9ea0800000000000000
+      internalID: -5864357233321479465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RF_0
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 0
+        width: 76
+        height: 137
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cba1168da726cb43a600cbae72df008
+      internalID: 1730554349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4b8e3e69c3ca1424db5acfe93cae36fd
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Correr_Adelante-removebg-preview_0: -4894318741247775692
+      Correr_Adelante-removebg-preview_1: 5684274701008653745
+      Correr_Adelante-removebg-preview_10: -4483427301280051200
+      Correr_Adelante-removebg-preview_11: -3753296732243319741
+      Correr_Adelante-removebg-preview_12: 3335848438899397393
+      Correr_Adelante-removebg-preview_13: 2674498893351520739
+      Correr_Adelante-removebg-preview_14: -5864357233321479465
+      Correr_Adelante-removebg-preview_2: 8849673732887422121
+      Correr_Adelante-removebg-preview_3: -5553010064538495306
+      Correr_Adelante-removebg-preview_4: -724931143531190330
+      Correr_Adelante-removebg-preview_5: -3893674990921000593
+      Correr_Adelante-removebg-preview_6: 509286491066169631
+      Correr_Adelante-removebg-preview_7: 3417162992316628534
+      Correr_Adelante-removebg-preview_8: 536719523954152668
+      Correr_Adelante-removebg-preview_9: 317790902485825838
+      RF_0: 1730554349
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
