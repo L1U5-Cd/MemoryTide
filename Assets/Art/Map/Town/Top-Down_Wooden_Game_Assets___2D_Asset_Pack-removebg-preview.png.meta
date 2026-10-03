@@ -1,0 +1,1976 @@
+fileFormatVersion: 2
+guid: 5bd68f5d6145bfe4b903f014e6d702c3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6130840926135748954
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_0
+  - first:
+      213: -2398953676764279316
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_1
+  - first:
+      213: -8665859923983433886
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_2
+  - first:
+      213: -7431709874117514051
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_3
+  - first:
+      213: 5525593959254315565
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_4
+  - first:
+      213: -8637086509401479398
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_5
+  - first:
+      213: 5512368551768226011
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_6
+  - first:
+      213: -2494732178088167273
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_7
+  - first:
+      213: 6866610211703040758
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_8
+  - first:
+      213: 128983815544534871
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_9
+  - first:
+      213: 7446466626736760458
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_10
+  - first:
+      213: 3709443320440729615
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_11
+  - first:
+      213: -4894039535529507522
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_12
+  - first:
+      213: 6771893362278719349
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_13
+  - first:
+      213: -3572821421717715253
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_14
+  - first:
+      213: -1795881473961323026
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_15
+  - first:
+      213: 5098667219738458036
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_16
+  - first:
+      213: 1689007309672591563
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_17
+  - first:
+      213: 3156171919343354541
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_18
+  - first:
+      213: 2755051583776214167
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_19
+  - first:
+      213: -3851842644099811897
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_20
+  - first:
+      213: -2548528855920329893
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_21
+  - first:
+      213: -255278581278492091
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_22
+  - first:
+      213: 1556548234564876256
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_23
+  - first:
+      213: 6685212183164254587
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_24
+  - first:
+      213: -2190174352277322984
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_25
+  - first:
+      213: 707451781500593612
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_26
+  - first:
+      213: -5496586767368719212
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_27
+  - first:
+      213: 6051502897487052095
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_28
+  - first:
+      213: 3223169943449646306
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_29
+  - first:
+      213: 5086254834213889752
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_30
+  - first:
+      213: 7389382432182281889
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_31
+  - first:
+      213: 7810814666535099791
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_32
+  - first:
+      213: 3115161132353579285
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_33
+  - first:
+      213: -2976406676253264676
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_34
+  - first:
+      213: -2427059668487566886
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_35
+  - first:
+      213: -3083353274474286714
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_36
+  - first:
+      213: -2546658108347636542
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_37
+  - first:
+      213: 8664939279817536502
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_38
+  - first:
+      213: 548421591260353294
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_39
+  - first:
+      213: -1885975682864806218
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_40
+  - first:
+      213: -1812416735116719985
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_41
+  - first:
+      213: -1878771823057973943
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_42
+  - first:
+      213: 899423772535632885
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_43
+  - first:
+      213: 3617184979239816690
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_44
+  - first:
+      213: 4257225591070120816
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_45
+  - first:
+      213: -1888492265844769882
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_46
+  - first:
+      213: -5264166483843953938
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_47
+  - first:
+      213: -1993170246237673166
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_48
+  - first:
+      213: -6629645912082636328
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_49
+  - first:
+      213: 971584497963081691
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_50
+  - first:
+      213: 6247472115469980766
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_51
+  - first:
+      213: 771199452153029845
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_52
+  - first:
+      213: -6216958663464300441
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_53
+  - first:
+      213: 1564966799689120593
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_54
+  - first:
+      213: 4600542836105607158
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_55
+  - first:
+      213: 6663616920588832620
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_56
+  - first:
+      213: -5384870249117396555
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_57
+  - first:
+      213: -8946355592027837379
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_58
+  - first:
+      213: -8684867210190905352
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_59
+  - first:
+      213: -6277105949008861770
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_60
+  - first:
+      213: -8504905479595196429
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_61
+  - first:
+      213: -391742706075553802
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_62
+  - first:
+      213: 4887454064756104134
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_63
+  - first:
+      213: -7137796140631606790
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_64
+  - first:
+      213: -6809389439841159648
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_65
+  - first:
+      213: -2202766470355687194
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_66
+  - first:
+      213: 4748240994119424674
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_67
+  - first:
+      213: 5984815395493984432
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_68
+  - first:
+      213: -5769802712281450944
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_69
+  - first:
+      213: -1426025559989555756
+    second: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_70
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 354
+        width: 44
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a6704709a0eaeaa0800000000000000
+      internalID: -6130840926135748954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_1
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 358
+        width: 37
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ced09d7575435bed0800000000000000
+      internalID: -2398953676764279316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_2
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 359
+        width: 37
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f7ca5105eacb780800000000000000
+      internalID: -8665859923983433886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_3
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 360
+        width: 36
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbc667f8e334dd890800000000000000
+      internalID: -7431709874117514051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_4
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 360
+        width: 40
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d22d56a1e6adeac40800000000000000
+      internalID: 5525593959254315565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_5
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 361
+        width: 52
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a176ec8b497e22880800000000000000
+      internalID: -8637086509401479398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_6
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 361
+        width: 42
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd8fd27fdfddf7c40800000000000000
+      internalID: 5512368551768226011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_7
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 361
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 798715b3d4ee06dd0800000000000000
+      internalID: -2494732178088167273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_8
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 345
+        width: 76
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fa21af4b991b4f50800000000000000
+      internalID: 6866610211703040758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_9
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 346
+        width: 42
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7577e4bc81e3ac100800000000000000
+      internalID: 128983815544534871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_10
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 354
+        width: 24
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a862276a1f9275760800000000000000
+      internalID: 7446466626736760458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_11
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 327
+        width: 45
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f00b055eb079a7330800000000000000
+      internalID: 3709443320440729615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_12
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 302
+        width: 38
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e35cb00e8f0e41cb0800000000000000
+      internalID: -4894039535529507522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_13
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 302
+        width: 37
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57fd27b42299afd50800000000000000
+      internalID: 6771893362278719349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_14
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 303
+        width: 40
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc60c98b8d9ca6ec0800000000000000
+      internalID: -3572821421717715253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_15
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 309
+        width: 35
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee594dd705fb317e0800000000000000
+      internalID: -1795881473961323026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_16
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 310
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b7707c82da12c640800000000000000
+      internalID: 5098667219738458036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_17
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 305
+        width: 78
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc0b21c033f807710800000000000000
+      internalID: 1689007309672591563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_18
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 306
+        width: 42
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da2068673a9fccb20800000000000000
+      internalID: 3156171919343354541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_19
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 319
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79ccbdc81d8eb3620800000000000000
+      internalID: 2755051583776214167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_20
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 310
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c5babbe5818b8ac0800000000000000
+      internalID: -3851842644099811897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_21
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 305
+        width: 93
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5b390b128ec1acd0800000000000000
+      internalID: -2548528855920329893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_22
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 265
+        width: 82
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54a312c9b71157cf0800000000000000
+      internalID: -255278581278492091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_23
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 260
+        width: 50
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e730055f58f99510800000000000000
+      internalID: 1556548234564876256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_24
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 260
+        width: 39
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b797e919f05a6cc50800000000000000
+      internalID: 6685212183164254587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_25
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 261
+        width: 43
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 813c658d700fa91e0800000000000000
+      internalID: -2190174352277322984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_26
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 254
+        width: 63
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc56f04a5af51d900800000000000000
+      internalID: 707451781500593612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_27
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 253
+        width: 43
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 494ffdd057338b3b0800000000000000
+      internalID: -5496586767368719212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_28
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 250
+        width: 41
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3d76f1b2d14bf350800000000000000
+      internalID: 6051502897487052095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_29
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 253
+        width: 13
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e4380a8cfffabc20800000000000000
+      internalID: 3223169943449646306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_30
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 259
+        width: 58
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d6ae66d2d1069640800000000000000
+      internalID: 5086254834213889752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_31
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 242
+        width: 52
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a6acb3eb2c5c8660800000000000000
+      internalID: 7389382432182281889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_32
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 201
+        width: 47
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8d5c354e86956c60800000000000000
+      internalID: 7810814666535099791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_33
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 171
+        width: 62
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 519e9088b864b3b20800000000000000
+      internalID: 3115161132353579285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_34
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 181
+        width: 55
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd4b2dac5eda1b6d0800000000000000
+      internalID: -2976406676253264676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_35
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 201
+        width: 37
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad90f13371a515ed0800000000000000
+      internalID: -2427059668487566886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_36
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 206
+        width: 48
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6813ced788ab535d0800000000000000
+      internalID: -3083353274474286714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_37
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 165
+        width: 68
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c4229771f378acd0800000000000000
+      internalID: -2546658108347636542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_38
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 142
+        width: 74
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f37addbd5c004870800000000000000
+      internalID: 8664939279817536502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_39
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 193
+        width: 61
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e035a3618826c9700800000000000000
+      internalID: 548421591260353294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_40
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 182
+        width: 60
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b681d7db1ba3d5e0800000000000000
+      internalID: -1885975682864806218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_41
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 111
+        width: 53
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f88056ef49009d6e0800000000000000
+      internalID: -1812416735116719985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_42
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 117
+        width: 92
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94dcd982bf24de5e0800000000000000
+      internalID: -1878771823057973943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_43
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 115
+        width: 75
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f33780e7256b7c00800000000000000
+      internalID: 899423772535632885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_44
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 112
+        width: 33
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fdc77ee292d23230800000000000000
+      internalID: 3617184979239816690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_45
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 117
+        width: 34
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07bdf6c8e14b41b30800000000000000
+      internalID: 4257225591070120816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_46
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 138
+        width: 51
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6abff353a4abac5e0800000000000000
+      internalID: -1888492265844769882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_47
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 119
+        width: 64
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeac6f3497ce1f6b0800000000000000
+      internalID: -5264166483843953938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_48
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 63
+        width: 52
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2392028a836d654e0800000000000000
+      internalID: -1993170246237673166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_49
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 67
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d1a1b71b24cef3a0800000000000000
+      internalID: -6629645912082636328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_50
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 77
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdf9d5604f2cb7d00800000000000000
+      internalID: 971584497963081691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_51
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 73
+        width: 33
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e541fbad9ca73b650800000000000000
+      internalID: 6247472115469980766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_52
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 71
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d4ae84d0d9d3ba00800000000000000
+      internalID: 771199452153029845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_53
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 72
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7605ce0d80de8b9a0800000000000000
+      internalID: -6216958663464300441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_54
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 65
+        width: 42
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15bffb44301e7b510800000000000000
+      internalID: 1564966799689120593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_55
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 81
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f7fa00b55968df30800000000000000
+      internalID: 4600542836105607158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_56
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 68
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6fcafea84ce97c50800000000000000
+      internalID: 6663616920588832620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_57
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 80
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b1d9c7e9091545b0800000000000000
+      internalID: -5384870249117396555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_58
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 81
+        width: 30
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ce9d62df828d380800000000000000
+      internalID: -8946355592027837379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_59
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 76
+        width: 69
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ff12276947297780800000000000000
+      internalID: -8684867210190905352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_60
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 50
+        width: 69
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b5e5db956d33e8a0800000000000000
+      internalID: -6277105949008861770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_61
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 9
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ff7478f68188f980800000000000000
+      internalID: -8504905479595196429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_62
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 9
+        width: 44
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ff24099510409af0800000000000000
+      internalID: -391742706075553802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_63
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 9
+        width: 44
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cb93d9b399b3d340800000000000000
+      internalID: 4887454064756104134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_64
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 9
+        width: 44
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af9bf7e4a3471fc90800000000000000
+      internalID: -7137796140631606790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_65
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 9
+        width: 45
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 026b8f4d1603081a0800000000000000
+      internalID: -6809389439841159648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_66
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 9
+        width: 48
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e8ee43e0933e61e0800000000000000
+      internalID: -2202766470355687194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_67
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 9
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aa9f62e60425e140800000000000000
+      internalID: 4748240994119424674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_68
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 9
+        width: 52
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b835bea4e55e0350800000000000000
+      internalID: 5984815395493984432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_69
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 13
+        width: 24
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 046f06eb00b8defa0800000000000000
+      internalID: -5769802712281450944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_70
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 21
+        width: 69
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dde1300f4db53ce0800000000000000
+      internalID: -1426025559989555756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_0: -6130840926135748954
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_1: -2398953676764279316
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_10: 7446466626736760458
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_11: 3709443320440729615
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_12: -4894039535529507522
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_13: 6771893362278719349
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_14: -3572821421717715253
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_15: -1795881473961323026
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_16: 5098667219738458036
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_17: 1689007309672591563
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_18: 3156171919343354541
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_19: 2755051583776214167
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_2: -8665859923983433886
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_20: -3851842644099811897
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_21: -2548528855920329893
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_22: -255278581278492091
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_23: 1556548234564876256
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_24: 6685212183164254587
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_25: -2190174352277322984
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_26: 707451781500593612
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_27: -5496586767368719212
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_28: 6051502897487052095
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_29: 3223169943449646306
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_3: -7431709874117514051
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_30: 5086254834213889752
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_31: 7389382432182281889
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_32: 7810814666535099791
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_33: 3115161132353579285
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_34: -2976406676253264676
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_35: -2427059668487566886
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_36: -3083353274474286714
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_37: -2546658108347636542
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_38: 8664939279817536502
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_39: 548421591260353294
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_4: 5525593959254315565
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_40: -1885975682864806218
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_41: -1812416735116719985
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_42: -1878771823057973943
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_43: 899423772535632885
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_44: 3617184979239816690
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_45: 4257225591070120816
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_46: -1888492265844769882
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_47: -5264166483843953938
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_48: -1993170246237673166
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_49: -6629645912082636328
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_5: -8637086509401479398
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_50: 971584497963081691
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_51: 6247472115469980766
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_52: 771199452153029845
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_53: -6216958663464300441
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_54: 1564966799689120593
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_55: 4600542836105607158
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_56: 6663616920588832620
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_57: -5384870249117396555
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_58: -8946355592027837379
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_59: -8684867210190905352
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_6: 5512368551768226011
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_60: -6277105949008861770
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_61: -8504905479595196429
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_62: -391742706075553802
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_63: 4887454064756104134
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_64: -7137796140631606790
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_65: -6809389439841159648
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_66: -2202766470355687194
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_67: 4748240994119424674
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_68: 5984815395493984432
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_69: -5769802712281450944
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_7: -2494732178088167273
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_70: -1426025559989555756
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_8: 6866610211703040758
+      Top-Down_Wooden_Game_Assets___2D_Asset_Pack-removebg-preview_9: 128983815544534871
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
