@@ -17,6 +17,11 @@ public class GestorTransicionEscena : MonoBehaviour
         {
             Instancia = this;
             DontDestroyOnLoad(gameObject);
+            if (panelFundido != null)
+            {
+                panelFundido.alpha = 0f;
+                panelFundido.blocksRaycasts = false;
+            }   
         }
         else
         {

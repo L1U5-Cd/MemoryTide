@@ -1,0 +1,1040 @@
+fileFormatVersion: 2
+guid: c8c4a7fa041736e4a83476f45d367e69
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5978429147479986947
+    second: Industria2_0
+  - first:
+      213: 4986934680634021310
+    second: Industria2_1
+  - first:
+      213: -1733027394965584514
+    second: Industria2_2
+  - first:
+      213: 8256552941581604310
+    second: Industria2_3
+  - first:
+      213: -4001550060017915126
+    second: Industria2_4
+  - first:
+      213: 4582778555545683905
+    second: Industria2_5
+  - first:
+      213: -6435422617328263470
+    second: Industria2_6
+  - first:
+      213: -4553967492471338688
+    second: Industria2_7
+  - first:
+      213: 4236718704537491
+    second: Industria2_8
+  - first:
+      213: -3053058106848950863
+    second: Industria2_9
+  - first:
+      213: 680356726988401481
+    second: Industria2_10
+  - first:
+      213: 7329921262018401984
+    second: Industria2_11
+  - first:
+      213: -1648251170245099424
+    second: Industria2_12
+  - first:
+      213: -6456981968240711315
+    second: Industria2_13
+  - first:
+      213: -5491939924244423251
+    second: Industria2_14
+  - first:
+      213: -4007099379189064335
+    second: Industria2_15
+  - first:
+      213: 7942282969648781600
+    second: Industria2_16
+  - first:
+      213: -2029897989621216451
+    second: Industria2_17
+  - first:
+      213: 3671858940522628818
+    second: Industria2_18
+  - first:
+      213: -1803323126611986736
+    second: Industria2_19
+  - first:
+      213: 5853936741090791983
+    second: Industria2_20
+  - first:
+      213: 6343259770212272630
+    second: Industria2_21
+  - first:
+      213: -1239269228717823111
+    second: Industria2_22
+  - first:
+      213: 7293589719168228486
+    second: Industria2_23
+  - first:
+      213: -7677152704868316699
+    second: Industria2_24
+  - first:
+      213: 7126798398503053038
+    second: Industria2_25
+  - first:
+      213: 4033366827531404111
+    second: Industria2_26
+  - first:
+      213: -3154950880425139971
+    second: Industria2_27
+  - first:
+      213: 8750086998303975351
+    second: Industria2_28
+  - first:
+      213: 3665829561947125846
+    second: Industria2_29
+  - first:
+      213: -7482206523394841059
+    second: Industria2_30
+  - first:
+      213: -7689633407323047634
+    second: Industria2_31
+  - first:
+      213: -1475571286611452462
+    second: Industria2_32
+  - first:
+      213: -3273204635383506473
+    second: Industria2_33
+  - first:
+      213: -126640287279017838
+    second: Industria2_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Industria2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 255
+        width: 193
+        height: 257
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 303d26272a5a7f250800000000000000
+      internalID: 5978429147479986947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Industria2_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 415
+        width: 113
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb5544d8ba6253540800000000000000
+      internalID: 4986934680634021310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Industria2_2
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 385
+        width: 32
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e754e0924cc03f7e0800000000000000
+      internalID: -1733027394965584514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Industria2_3
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 468
+        width: 98
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d59d20c72b259270800000000000000
+      internalID: 8256552941581604310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Industria2_4
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 483
+        width: 29
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0b60b9eb63a778c0800000000000000
+      internalID: -4001550060017915126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Industria2_5
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 479
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c7049fc0dc499f30800000000000000
+      internalID: 4582778555545683905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Industria2_6
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 359
+        width: 98
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2de52a2d939c0b6a0800000000000000
+      internalID: -6435422617328263470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Industria2_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 66
+        width: 358
+        height: 249
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 049c19c81be0dc0c0800000000000000
+      internalID: -4553967492471338688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Industria2_8
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 223
+        width: 31
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39fa561f54d0f0000800000000000000
+      internalID: 4236718704537491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Industria2_9
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 223
+        width: 32
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b544aed3db51a5d0800000000000000
+      internalID: -3053058106848950863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Industria2_10
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 224
+        width: 63
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94be0b8a6dc117900800000000000000
+      internalID: 680356726988401481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Industria2_11
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 271
+        width: 29
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c6903e5d8c19b560800000000000000
+      internalID: 7329921262018401984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Industria2_12
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 234
+        width: 66
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0604be02b4c3029e0800000000000000
+      internalID: -1648251170245099424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Industria2_13
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 155
+        width: 32
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d69e8e54c113466a0800000000000000
+      internalID: -6456981968240711315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Industria2_14
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 161
+        width: 61
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dad10a78cb5b8c3b0800000000000000
+      internalID: -5491939924244423251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Industria2_15
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 159
+        width: 34
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17d5fbb585ce368c0800000000000000
+      internalID: -4007099379189064335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Industria2_16
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 166
+        width: 28
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 029dc87e748a83e60800000000000000
+      internalID: 7942282969648781600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Industria2_17
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 95
+        width: 23
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b0956888a54d3e0800000000000000
+      internalID: -2029897989621216451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Industria2_18
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 129
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d68137804015f230800000000000000
+      internalID: 3671858940522628818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Industria2_19
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 92
+        width: 65
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d6bb07bb2f49f6e0800000000000000
+      internalID: -1803323126611986736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Industria2_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 97
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f221356537c5d3150800000000000000
+      internalID: 5853936741090791983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Industria2_21
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 65
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f947892729c70850800000000000000
+      internalID: 6343259770212272630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Industria2_22
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 39
+        width: 41
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97ba331d33b3dcee0800000000000000
+      internalID: -1239269228717823111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Industria2_23
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 5
+        width: 130
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68c967cd439083560800000000000000
+      internalID: 7293589719168228486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Industria2_24
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 5
+        width: 24
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e905eb4a46457590800000000000000
+      internalID: -7677152704868316699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Industria2_25
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 42
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee6e890526977e260800000000000000
+      internalID: 7126798398503053038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Industria2_26
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 31
+        width: 27
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f438adb82c569f730800000000000000
+      internalID: 4033366827531404111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Industria2_27
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 31
+        width: 30
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df02470d3ec5734d0800000000000000
+      internalID: -3154950880425139971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Industria2_28
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 31
+        width: 65
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b72ca7d3cd8e6970800000000000000
+      internalID: 8750086998303975351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Industria2_29
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 10
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 658fbfe6094afd230800000000000000
+      internalID: 3665829561947125846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Industria2_30
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 12
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d16a0f43fccd92890800000000000000
+      internalID: -7482206523394841059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Industria2_31
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 15
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e29788f482fe84590800000000000000
+      internalID: -7689633407323047634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Industria2_32
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 0
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dd12c49bb7b58be0800000000000000
+      internalID: -1475571286611452462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Industria2_33
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 0
+        width: 48
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d9ddcee9bd3392d0800000000000000
+      internalID: -3273204635383506473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Industria2_34
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 5
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2901b7664551e3ef0800000000000000
+      internalID: -126640287279017838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 42353e372609dd547ab76d699d587da7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Industria2_0: 5978429147479986947
+      Industria2_1: 4986934680634021310
+      Industria2_10: 680356726988401481
+      Industria2_11: 7329921262018401984
+      Industria2_12: -1648251170245099424
+      Industria2_13: -6456981968240711315
+      Industria2_14: -5491939924244423251
+      Industria2_15: -4007099379189064335
+      Industria2_16: 7942282969648781600
+      Industria2_17: -2029897989621216451
+      Industria2_18: 3671858940522628818
+      Industria2_19: -1803323126611986736
+      Industria2_2: -1733027394965584514
+      Industria2_20: 5853936741090791983
+      Industria2_21: 6343259770212272630
+      Industria2_22: -1239269228717823111
+      Industria2_23: 7293589719168228486
+      Industria2_24: -7677152704868316699
+      Industria2_25: 7126798398503053038
+      Industria2_26: 4033366827531404111
+      Industria2_27: -3154950880425139971
+      Industria2_28: 8750086998303975351
+      Industria2_29: 3665829561947125846
+      Industria2_3: 8256552941581604310
+      Industria2_30: -7482206523394841059
+      Industria2_31: -7689633407323047634
+      Industria2_32: -1475571286611452462
+      Industria2_33: -3273204635383506473
+      Industria2_34: -126640287279017838
+      Industria2_4: -4001550060017915126
+      Industria2_5: 4582778555545683905
+      Industria2_6: -6435422617328263470
+      Industria2_7: -4553967492471338688
+      Industria2_8: 4236718704537491
+      Industria2_9: -3053058106848950863
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

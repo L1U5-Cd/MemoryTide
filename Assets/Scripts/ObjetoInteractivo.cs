@@ -15,7 +15,13 @@ public class ObjetoInteractivo : MonoBehaviour
     [Tooltip("Sprite del objeto interno (Llave, espada, medalla, etc.) o déjalo vacío si solo es texto")]
     public Sprite imagenContenidoInterno;
 
+    [Header("Progreso (opcional, para condicionar otras cosas)")]
+    [Tooltip("Si lo llenas, se registra en InventarioJuego al abrirse por primera vez")]
+    public string idProgreso;
+
     private bool jugadorCerca = false;
+
+
 
     void Update()
     {
@@ -34,7 +40,12 @@ public class ObjetoInteractivo : MonoBehaviour
                 if (AdministradorDialogo.Instancia != null)
                 {
                     AdministradorDialogo.Instancia.AbrirVentanaInteractiva(mensajeAlInteractuar, imagenContenidoInterno, diseñoFondoEspecifico);
+                    if (!string.IsNullOrEmpty(idProgreso))
+                    {
+                        InventarioJuego.AgregarItem(idProgreso);
+                    }
                 }
+
                 if (SistemaInteraccion.Instancia != null)
                 {
                     SistemaInteraccion.Instancia.OcultarIndicador(transform);
